@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Support for the Scale Yard app by Karuba Code: restoring Scale Yard Pro, ruler calibration, and privacy.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#1f3a5f" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1a26" media="(prefers-color-scheme: dark)">
+  <title>Support — Scale Yard</title>
+  <style>
+    /* Brass & Blueprint. Inline only: no remote fonts, images, or trackers. */
+    :root {
+      color-scheme: light;
+      --paper: #f7f4ec;
+      --ink: #1b1f24;
+      --navy: #1f3a5f;
+      --on-navy: #ffffff;
+      --brass: #a87a1e;
+      --rule: #7f848d;
+      --code-bg: #d6e3f7;
+      --code-ink: #0b1d35;
+      --focus: #1f3a5f;
+      --select: #f4e4b9;
+      --select-ink: #1b1f24;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --paper: #0f1a26;
+        --ink: #e6e9ee;
+        --navy: #9db9e0;
+        --on-navy: #0b2240;
+        --brass: #e2b65a;
+        --rule: #8a93a0;
+        --code-bg: #2d4a73;
+        --code-ink: #d6e3f7;
+        --focus: #e2b65a;
+        --select: #5a4310;
+        --select-ink: #f7e0a8;
+      }
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      border-top: 6px solid var(--brass);
+      font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+      font-size: 1.0625rem;
+      line-height: 1.65;
+    }
+
+    ::selection {
+      background: var(--select);
+      color: var(--select-ink);
+    }
+
+    .skip {
+      position: absolute;
+      left: 0.75rem;
+      top: 0;
+      transform: translateY(-120%);
+      background: var(--navy);
+      color: var(--on-navy);
+      padding: 0.5rem 0.75rem;
+      z-index: 1;
+      text-decoration: none;
+    }
+
+    .skip:focus {
+      transform: none;
+      top: 0.75rem;
+    }
+
+    main {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: clamp(1.5rem, 4vw, 3rem) clamp(1rem, 4vw, 1.5rem) 4rem;
+    }
+
+    header {
+      margin-bottom: 1.75rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    h1,
+    h2 {
+      font-family: Georgia, "Iowan Old Style", Palatino, "Palatino Linotype", serif;
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--navy);
+    }
+
+    h1 {
+      margin: 0 0 0.85rem;
+      font-size: clamp(1.8rem, 1.2rem + 2vw, 2.4rem);
+    }
+
+    h2 {
+      margin: 2rem 0 0.75rem;
+      font-size: clamp(1.25rem, 1.05rem + 0.8vw, 1.5rem);
+    }
+
+    p,
+    ul {
+      margin: 0 0 1rem;
+    }
+
+    .app-name,
+    .developer,
+    .version {
+      margin: 0;
+    }
+
+    .app-name {
+      font-size: 1.125rem;
+    }
+
+    .developer {
+      margin-top: 0.15rem;
+    }
+
+    .version {
+      margin-top: 0.15rem;
+    }
+
+    ul {
+      padding-left: 1.25rem;
+    }
+
+    li {
+      margin: 0.35rem 0;
+      padding-left: 0.2rem;
+    }
+
+    li::marker {
+      color: var(--navy);
+    }
+
+    a {
+      color: var(--navy);
+      text-underline-offset: 0.15em;
+    }
+
+    a:hover {
+      text-decoration-thickness: 2px;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    code {
+      font-family: ui-monospace, "Cascadia Code", "Segoe UI Mono", Menlo, Consolas, monospace;
+      font-size: 0.92em;
+      background: var(--code-bg);
+      color: var(--code-ink);
+      padding: 0.1em 0.35em;
+      border-radius: 0.2rem;
+    }
+
+    @media print {
+      body {
+        border-top: 0;
+        background: #fff;
+        color: #000;
+      }
+
+      h1,
+      h2,
+      a,
+      li::marker,
+      code {
+        color: #000;
+        background: transparent;
+      }
+
+      main {
+        max-width: none;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#support">Skip to support</a>
+  <main id="support">
+    <header>
+      <h1>Support</h1>
+      <p class="app-name"><strong>Scale Yard</strong></p>
+      <p class="developer">Karuba Code</p>
+    </header>
+
+    <p>Need help with Scale Yard? Email <a href="mailto:karubacode@gmail.com">karubacode@gmail.com</a> and include your device, whether you are on Android or iPhone, and a short description of the problem.</p>
+
+    <section>
+      <h2>Restore Scale Yard Pro</h2>
+      <p>Scale Yard Pro is a one-time purchase, not a subscription. If you reinstall the app or move to a new phone, you can unlock it again without paying twice:</p>
+      <ul>
+        <li>Open the Pro screen in Scale Yard.</li>
+        <li>Tap <strong>Restore purchases</strong>.</li>
+        <li>Make sure you are signed in to the same Google account (Android, Google Play) or Apple Account (iPhone, App Store) that you used to buy Pro.</li>
+      </ul>
+      <p>If the app says no Pro purchase was found, check that you are signed in to the account that bought Pro and that the device is online, then try Restore purchases again. If it still does not unlock, email us and include the store receipt if you have it.</p>
+    </section>
+
+    <section>
+      <h2>Ruler calibration</h2>
+      <p>Phones report their screen size differently, so the on-screen ruler may be slightly off on some devices. To fix it, open Preferences and adjust the <strong>Ruler calibration</strong> slider until the ruler matches a real ruler held against the screen. <strong>Reset to defaults</strong> returns calibration to 100%.</p>
+    </section>
+
+    <section>
+      <h2>Privacy</h2>
+      <p>Scale Yard works offline. It has no accounts, no ads, and no analytics, and your saved layouts, custom scales, and preferences stay on your device. Purchases are handled by Google Play or the App Store. See the <a href="privacy-policy.html">Scale Yard privacy policy</a>.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p><a href="mailto:karubacode@gmail.com">karubacode@gmail.com</a></p>
+    </section>
+  </main>
+</body>
+</html>
